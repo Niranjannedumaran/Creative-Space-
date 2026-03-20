@@ -1,0 +1,21 @@
+src/App.tsx(12,39): error TS2304: Cannot find name 'useState'.
+src/components/IntelligentInput.tsx(5,29): error TS2304: Cannot find name 'useState'.
+src/components/IntelligentInput.tsx(6,31): error TS2304: Cannot find name 'useState'.
+src/components/NumericalInput.tsx(15,29): error TS2304: Cannot find name 'useState'.
+src/components/VerificationStack.tsx(11,29): error TS2304: Cannot find name 'useState'.
+src/components/VerificationStack.tsx(14,14): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+src/components/VerificationStack.tsx(14,34): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/components/VerificationStack.tsx(23,21): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/components/VerificationStack.tsx(23,25): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+src/context/PrivacyContext.tsx(8,24): error TS2304: Cannot find name 'createContext'.
+src/context/PrivacyContext.tsx(10,59): error TS2304: Cannot find name 'ReactNode'.
+src/context/PrivacyContext.tsx(11,51): error TS2304: Cannot find name 'useState'.
+src/context/PrivacyContext.tsx(30,19): error TS2552: Cannot find name 'useContext'. Did you mean 'context'?
+src/context/ProfileContext.tsx(25,24): error TS2304: Cannot find name 'createContext'.
+src/context/ProfileContext.tsx(27,59): error TS2304: Cannot find name 'ReactNode'.
+src/context/ProfileContext.tsx(28,47): error TS2304: Cannot find name 'useState'.
+src/context/ProfileContext.tsx(29,41): error TS2304: Cannot find name 'useState'.
+src/context/ProfileContext.tsx(31,3): error TS2686: 'React' refers to a UMD global, but the current file is a module. Consider adding an import instead.
+src/context/ProfileContext.tsx(63,19): error TS2552: Cannot find name 'useContext'. Did you mean 'context'?
+src/pages/Dashboard.tsx(8,47): error TS2304: Cannot find name 'useState'.
+src/pages/ProfileManagement.tsx(18,25): error TS7006: Parameter 'profile' implicitly has an 'any' type.
