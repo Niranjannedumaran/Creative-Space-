@@ -15,8 +15,8 @@ export function BlurText({ text, className = '', delay = 0 }: BlurTextProps) {
       {words.map((word, i) => (
         <motion.span
           key={i}
-          initial={{ filter: 'blur(10px)', opacity: 0, y: 50 }}
-          whileInView={{ filter: 'blur(0px)', opacity: 1, y: 0 }}
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{
             duration: 0.35,

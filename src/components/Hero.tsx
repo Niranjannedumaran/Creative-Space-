@@ -13,7 +13,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section id="home" className="relative w-full min-h-screen flex flex-col items-center justify-center overflow-hidden bg-black px-6">
+    <section id="home" className="relative w-full min-h-screen min-h-[100svh] flex flex-col items-center justify-center overflow-hidden bg-black px-6">
       {/* Background video */}
       <video
         ref={videoRef}
@@ -22,8 +22,8 @@ export function Hero() {
         loop
         muted
         playsInline
-        poster="/images/hero_bg.jpeg"
-        className="absolute top-[20%] left-0 w-full h-auto object-contain z-0 opacity-80"
+        className="absolute inset-0 w-full h-full object-cover z-0"
+        style={{ transform: 'translate3d(0,0,0)', backfaceVisibility: 'hidden' }}
       />
 
       {/* Overlays */}
@@ -53,8 +53,8 @@ export function Hero() {
         
         {/* Subtext */}
         <motion.p 
-          initial={{ filter: 'blur(10px)', opacity: 0, y: 20 }}
-          animate={{ filter: 'blur(0px)', opacity: 1, y: 0 }}
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.9 }}
           className="text-white/60 text-lg md:text-xl font-body font-light max-w-2xl mx-auto mb-12"
         >
@@ -63,8 +63,8 @@ export function Hero() {
 
         {/* CTA Buttons */}
         <motion.div
-          initial={{ filter: 'blur(10px)', opacity: 0, y: 20 }}
-          animate={{ filter: 'blur(0px)', opacity: 1, y: 0 }}
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.1 }}
           className="flex flex-col sm:flex-row items-center gap-6"
         >
